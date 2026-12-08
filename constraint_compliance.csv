@@ -1,0 +1,8 @@
+system,within_budget_of_priced,within_budget_all,price_known,source_cat_match
+Popularity,0.6487,0.5839,0.9,0.1
+BM25,0.7389,0.5339,0.7194,0.8067
+Dense,0.7518,0.5274,0.6952,0.8007
+Dense+Intent,0.7681,0.5339,0.6952,0.8173
+Full,0.9801,0.9242,0.9387,0.8033
+Full−Budget,0.7495,0.5371,0.7081,0.8053
+Full−Category,0.9893,0.9629,0.971,0.804

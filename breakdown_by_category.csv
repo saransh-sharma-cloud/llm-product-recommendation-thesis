@@ -1,0 +1,141 @@
+level,category,system,NDCG@10,MRR,P@10,R@10,n
+lenient,Automotive,BM25,0.835,0.9667,0.5267,0.7526,15
+lenient,Automotive,Dense,0.85,0.9667,0.5533,0.7881,15
+lenient,Automotive,Dense+Intent,0.7876,0.9167,0.5533,0.7913,15
+lenient,Automotive,Full,0.7772,0.9167,0.5267,0.7656,15
+lenient,Automotive,Full−Budget,0.7684,0.9167,0.5333,0.7723,15
+lenient,Automotive,Full−Category,0.7995,0.9167,0.5467,0.7747,15
+lenient,Automotive,Popularity,0.0,0.0,0.0,0.0,15
+lenient,Cell Phones and Accessories,BM25,0.7805,1.0,0.9467,0.4938,15
+lenient,Cell Phones and Accessories,Dense,0.7312,0.9222,0.9267,0.4776,15
+lenient,Cell Phones and Accessories,Dense+Intent,0.7361,0.9556,0.9533,0.494,15
+lenient,Cell Phones and Accessories,Full,0.7132,0.9333,0.9,0.4591,15
+lenient,Cell Phones and Accessories,Full−Budget,0.7136,0.9556,0.9067,0.4652,15
+lenient,Cell Phones and Accessories,Full−Category,0.7247,0.9667,0.9,0.4542,15
+lenient,Cell Phones and Accessories,Popularity,0.0533,0.4083,0.0467,0.0223,15
+lenient,Clothing Shoes and Jewelry,BM25,0.678,0.8833,0.48,0.6891,15
+lenient,Clothing Shoes and Jewelry,Dense,0.5805,0.8407,0.4067,0.5806,15
+lenient,Clothing Shoes and Jewelry,Dense+Intent,0.5398,0.8,0.3667,0.5323,15
+lenient,Clothing Shoes and Jewelry,Full,0.5565,0.7667,0.3733,0.5311,15
+lenient,Clothing Shoes and Jewelry,Full−Budget,0.5304,0.7667,0.36,0.5158,15
+lenient,Clothing Shoes and Jewelry,Full−Category,0.5655,0.8,0.38,0.5476,15
+lenient,Clothing Shoes and Jewelry,Popularity,0.004,0.0167,0.0067,0.0083,15
+lenient,Electronics,BM25,0.6976,0.8028,0.44,0.6504,15
+lenient,Electronics,Dense,0.7998,0.94,0.5733,0.7507,15
+lenient,Electronics,Dense+Intent,0.8073,0.9407,0.5733,0.7458,15
+lenient,Electronics,Full,0.723,0.8556,0.46,0.6833,15
+lenient,Electronics,Full−Budget,0.6912,0.8407,0.4533,0.6666,15
+lenient,Electronics,Full−Category,0.8239,0.9222,0.5667,0.7558,15
+lenient,Electronics,Popularity,0.0111,0.0444,0.0133,0.0069,15
+lenient,Health and Household,BM25,0.8885,0.9667,0.64,0.8404,15
+lenient,Health and Household,Dense,0.9021,1.0,0.6133,0.8002,15
+lenient,Health and Household,Dense+Intent,0.9036,1.0,0.62,0.8051,15
+lenient,Health and Household,Full,0.6238,0.7356,0.44,0.5388,15
+lenient,Health and Household,Full−Budget,0.6381,0.7356,0.4733,0.5745,15
+lenient,Health and Household,Full−Category,0.8872,1.0,0.5867,0.7694,15
+lenient,Health and Household,Popularity,0.0,0.0,0.0,0.0,15
+lenient,Home and Kitchen,BM25,0.7932,1.0,0.6867,0.6891,15
+lenient,Home and Kitchen,Dense,0.7085,0.9333,0.66,0.665,15
+lenient,Home and Kitchen,Dense+Intent,0.6696,0.9667,0.6267,0.6293,15
+lenient,Home and Kitchen,Full,0.6006,0.9333,0.5133,0.534,15
+lenient,Home and Kitchen,Full−Budget,0.6127,0.9,0.5467,0.5647,15
+lenient,Home and Kitchen,Full−Category,0.6691,0.9333,0.6,0.6025,15
+lenient,Home and Kitchen,Popularity,0.0045,0.0067,0.0067,0.0074,15
+lenient,Office Products,BM25,0.7666,0.9133,0.48,0.7141,15
+lenient,Office Products,Dense,0.7153,0.9556,0.4333,0.6493,15
+lenient,Office Products,Dense+Intent,0.6906,0.9133,0.44,0.642,15
+lenient,Office Products,Full,0.5979,0.7237,0.34,0.5937,15
+lenient,Office Products,Full−Budget,0.5835,0.7284,0.3467,0.5795,15
+lenient,Office Products,Full−Category,0.7507,0.9429,0.4667,0.671,15
+lenient,Office Products,Popularity,0.0,0.0,0.0,0.0,15
+lenient,Patio Lawn and Garden,BM25,0.8255,1.0,0.52,0.708,15
+lenient,Patio Lawn and Garden,Dense,0.8583,1.0,0.5533,0.8072,15
+lenient,Patio Lawn and Garden,Dense+Intent,0.8607,1.0,0.58,0.839,15
+lenient,Patio Lawn and Garden,Full,0.6389,0.7484,0.4333,0.656,15
+lenient,Patio Lawn and Garden,Full−Budget,0.6181,0.7484,0.42,0.6315,15
+lenient,Patio Lawn and Garden,Full−Category,0.8552,1.0,0.5533,0.8079,15
+lenient,Patio Lawn and Garden,Popularity,0.0,0.0,0.0,0.0,15
+lenient,Sports and Outdoors,BM25,0.7738,0.8889,0.3533,0.7135,15
+lenient,Sports and Outdoors,Dense,0.7407,0.8778,0.34,0.7092,15
+lenient,Sports and Outdoors,Dense+Intent,0.7202,0.8741,0.3267,0.6698,15
+lenient,Sports and Outdoors,Full,0.6792,0.8741,0.3067,0.6287,15
+lenient,Sports and Outdoors,Full−Budget,0.6796,0.8741,0.3067,0.6287,15
+lenient,Sports and Outdoors,Full−Category,0.7285,0.8741,0.3133,0.6398,15
+lenient,Sports and Outdoors,Popularity,0.0,0.0,0.0,0.0,15
+lenient,Tools and Home Improvement,BM25,0.8389,0.9667,0.64,0.7471,15
+lenient,Tools and Home Improvement,Dense,0.751,1.0,0.6067,0.7427,15
+lenient,Tools and Home Improvement,Dense+Intent,0.7393,0.9133,0.6,0.7277,15
+lenient,Tools and Home Improvement,Full,0.5398,0.7651,0.3867,0.5252,15
+lenient,Tools and Home Improvement,Full−Budget,0.5205,0.7151,0.4067,0.5416,15
+lenient,Tools and Home Improvement,Full−Category,0.776,0.9667,0.6,0.7272,15
+lenient,Tools and Home Improvement,Popularity,0.0,0.0,0.0,0.0,15
+strict,Automotive,BM25,0.8276,0.8462,0.2231,0.9326,13
+strict,Automotive,Dense,0.8655,0.9103,0.2154,0.9421,13
+strict,Automotive,Dense+Intent,0.7987,0.7372,0.2154,0.9421,13
+strict,Automotive,Full,0.7838,0.6987,0.2077,0.8652,13
+strict,Automotive,Full−Budget,0.7765,0.6987,0.2077,0.8652,13
+strict,Automotive,Full−Category,0.8095,0.7372,0.2154,0.9421,13
+strict,Automotive,Popularity,0.0,0.0,0.0,0.0,13
+strict,Cell Phones and Accessories,BM25,0.7648,0.7205,0.4,0.5995,14
+strict,Cell Phones and Accessories,Dense,0.712,0.665,0.3714,0.6245,14
+strict,Cell Phones and Accessories,Dense+Intent,0.7173,0.6131,0.3714,0.5541,14
+strict,Cell Phones and Accessories,Full,0.6927,0.6304,0.3714,0.5541,14
+strict,Cell Phones and Accessories,Full−Budget,0.6931,0.6203,0.3714,0.5541,14
+strict,Cell Phones and Accessories,Full−Category,0.705,0.6458,0.3929,0.5809,14
+strict,Cell Phones and Accessories,Popularity,0.0571,0.1429,0.0143,0.0092,14
+strict,Clothing Shoes and Jewelry,BM25,0.7006,0.6175,0.1429,0.85,14
+strict,Clothing Shoes and Jewelry,Dense,0.5805,0.4937,0.1143,0.6774,14
+strict,Clothing Shoes and Jewelry,Dense+Intent,0.5201,0.4714,0.0786,0.5381,14
+strict,Clothing Shoes and Jewelry,Full,0.5381,0.4964,0.1,0.5845,14
+strict,Clothing Shoes and Jewelry,Full−Budget,0.5101,0.45,0.0857,0.556,14
+strict,Clothing Shoes and Jewelry,Full−Category,0.5477,0.5071,0.0929,0.5667,14
+strict,Clothing Shoes and Jewelry,Popularity,0.0043,0.0,0.0,0.0,14
+strict,Electronics,BM25,0.6976,0.6889,0.16,0.7,15
+strict,Electronics,Dense,0.7998,0.7283,0.2133,0.7944,15
+strict,Electronics,Dense+Intent,0.8073,0.7281,0.2333,0.8574,15
+strict,Electronics,Full,0.723,0.6689,0.24,0.8241,15
+strict,Electronics,Full−Budget,0.6912,0.6291,0.2267,0.7907,15
+strict,Electronics,Full−Category,0.8239,0.7578,0.24,0.8741,15
+strict,Electronics,Popularity,0.0111,0.0222,0.0067,0.0074,15
+strict,Health and Household,BM25,0.8857,0.881,0.2643,0.9264,14
+strict,Health and Household,Dense,0.9196,0.9643,0.2786,0.9692,14
+strict,Health and Household,Dense+Intent,0.9249,0.9643,0.2714,0.9621,14
+strict,Health and Household,Full,0.6523,0.6452,0.2143,0.6978,14
+strict,Health and Household,Full−Budget,0.6676,0.6452,0.2143,0.6978,14
+strict,Health and Household,Full−Category,0.9073,0.9643,0.2714,0.9621,14
+strict,Health and Household,Popularity,0.0,0.0,0.0,0.0,14
+strict,Home and Kitchen,BM25,0.801,0.667,0.1786,0.9732,14
+strict,Home and Kitchen,Dense,0.699,0.5221,0.1214,0.756,14
+strict,Home and Kitchen,Dense+Intent,0.657,0.4711,0.1071,0.7113,14
+strict,Home and Kitchen,Full,0.6115,0.5269,0.1143,0.7292,14
+strict,Home and Kitchen,Full−Budget,0.6245,0.5019,0.1143,0.7292,14
+strict,Home and Kitchen,Full−Category,0.6565,0.4918,0.1286,0.8304,14
+strict,Home and Kitchen,Popularity,0.0,0.0,0.0,0.0,14
+strict,Office Products,BM25,0.7666,0.7667,0.24,0.8233,15
+strict,Office Products,Dense,0.7153,0.7095,0.1867,0.74,15
+strict,Office Products,Dense+Intent,0.6906,0.6644,0.1867,0.7278,15
+strict,Office Products,Full,0.5979,0.6189,0.1467,0.6767,15
+strict,Office Products,Full−Budget,0.5835,0.6022,0.1333,0.5933,15
+strict,Office Products,Full−Category,0.7507,0.7439,0.2133,0.8444,15
+strict,Office Products,Popularity,0.0,0.0,0.0,0.0,15
+strict,Patio Lawn and Garden,BM25,0.813,0.775,0.2286,0.8548,14
+strict,Patio Lawn and Garden,Dense,0.8482,0.7381,0.2071,0.7976,14
+strict,Patio Lawn and Garden,Dense+Intent,0.8507,0.7381,0.2,0.7952,14
+strict,Patio Lawn and Garden,Full,0.6168,0.5228,0.1786,0.7,14
+strict,Patio Lawn and Garden,Full−Budget,0.5908,0.4769,0.1714,0.6286,14
+strict,Patio Lawn and Garden,Full−Category,0.8484,0.7857,0.2,0.7952,14
+strict,Patio Lawn and Garden,Popularity,0.0,0.0,0.0,0.0,14
+strict,Sports and Outdoors,BM25,0.7738,0.84,0.1467,0.9167,15
+strict,Sports and Outdoors,Dense,0.7407,0.7889,0.1333,0.85,15
+strict,Sports and Outdoors,Dense+Intent,0.7202,0.7444,0.1333,0.85,15
+strict,Sports and Outdoors,Full,0.6792,0.7222,0.1133,0.75,15
+strict,Sports and Outdoors,Full−Budget,0.6796,0.7222,0.1133,0.75,15
+strict,Sports and Outdoors,Full−Category,0.7285,0.7889,0.1333,0.85,15
+strict,Sports and Outdoors,Popularity,0.0,0.0,0.0,0.0,15
+strict,Tools and Home Improvement,BM25,0.8319,0.7564,0.2615,0.8743,13
+strict,Tools and Home Improvement,Dense,0.7688,0.6136,0.2154,0.699,13
+strict,Tools and Home Improvement,Dense+Intent,0.7587,0.6047,0.2308,0.7182,13
+strict,Tools and Home Improvement,Full,0.604,0.497,0.1385,0.734,13
+strict,Tools and Home Improvement,Full−Budget,0.5872,0.4393,0.1154,0.5801,13
+strict,Tools and Home Improvement,Full−Category,0.7757,0.6585,0.2538,0.872,13
+strict,Tools and Home Improvement,Popularity,0.0,0.0,0.0,0.0,13

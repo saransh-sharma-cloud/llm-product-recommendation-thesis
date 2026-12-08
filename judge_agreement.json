@@ -1,0 +1,24 @@
+{
+ "n": 58,
+ "exact_agreement": 0.724,
+ "cohen_kappa": 0.582,
+ "weighted_kappa_linear": 0.675,
+ "sample": "stratified 20/20/18 by Gemini grade (0/1/2) from aborted Gemini judging run",
+ "crosstab_gemini_rows_claude_cols": [
+  [
+   19,
+   1,
+   0
+  ],
+  [
+   6,
+   14,
+   0
+  ],
+  [
+   0,
+   9,
+   9
+  ]
+ ]
+}

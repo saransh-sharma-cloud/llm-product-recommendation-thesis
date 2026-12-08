@@ -1,0 +1,10 @@
+rank_bm25
+faiss-cpu
+sentence-transformers
+google-genai
+datasets
+pandas
+numpy
+scipy
+scikit-learn
+matplotlib

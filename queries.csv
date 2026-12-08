@@ -1,0 +1,181 @@
+qid,query,source,complexity,source_iid,source_category,given_budget
+S000,long formal evening gown with slit,synthetic,simple,5252,Clothing Shoes and Jewelry,
+S001,glittery slip-on shoes for a little girl to wear daily,synthetic,use_case,4416,Clothing Shoes and Jewelry,
+S002,organic cotton short sleeve baby onesies multipack under $25,synthetic,multi_constraint,4380,Clothing Shoes and Jewelry,25.0
+S003,full zip camo print hoodie,synthetic,simple,5269,Clothing Shoes and Jewelry,
+S004,comfortable waterproof slide sandals for running quick errands around town,synthetic,use_case,5425,Clothing Shoes and Jewelry,
+S005,looking for a loose sleeveless summer shirt with a square neckline for casual daily wear under $25,synthetic,multi_constraint,5059,Clothing Shoes and Jewelry,25.0
+S006,womens polka dot knit winter scarf,synthetic,simple,4583,Clothing Shoes and Jewelry,
+S007,comfortable elastic bra strap extenders to make tight bras fit better,synthetic,use_case,5010,Clothing Shoes and Jewelry,
+S008,comfortable leather mary jane shoes with a strap for men under $240,synthetic,multi_constraint,4326,Clothing Shoes and Jewelry,240.0
+S009,mens square frame sunglasses,synthetic,simple,5389,Clothing Shoes and Jewelry,
+S010,plus size shoulder cut out graphic blouse for casual weekend wear,synthetic,use_case,4445,Clothing Shoes and Jewelry,
+S011,comfortable cotton short sleeve printed shirt for everyday casual wear under $20,synthetic,multi_constraint,5248,Clothing Shoes and Jewelry,20.0
+S012,winter beanie hat and scarf set,synthetic,simple,4817,Clothing Shoes and Jewelry,
+S013,rose gold ear stretching kit with tapers for gradually expanding lobes,synthetic,use_case,4856,Clothing Shoes and Jewelry,
+S014,beaded crystal anime cosplay bracelet for fans looking for lightweight costume jewelry under $15,synthetic,multi_constraint,5003,Clothing Shoes and Jewelry,15.0
+S015,taco print food wrap sheets,synthetic,simple,11946,Home and Kitchen,
+S016,flexible waterproof led rope lights for bedroom decor with dimmable white glow,synthetic,use_case,10525,Home and Kitchen,
+S017,cute silicone cloud straw covers for tumbler cups to keep them clean under $10,synthetic,multi_constraint,11460,Home and Kitchen,10.0
+S018,handpainted wooden easter eggs,synthetic,simple,10653,Home and Kitchen,
+S019,bamboo coffee pod storage drawer to organize espresso capsules on the kitchen counter,synthetic,use_case,11886,Home and Kitchen,
+S020,large heavy duty cotton canvas shoulder bag for carrying groceries and beach gear under $20,synthetic,multi_constraint,11442,Home and Kitchen,20.0
+S021,battery operated flickering votive candles,synthetic,simple,10387,Home and Kitchen,
+S022,reusable food storage bags for packing kids lunches and snacks,synthetic,use_case,10740,Home and Kitchen,
+S023,wrinkle resistant decorative rectangle tablecloth for an outdoor dining table under $35,synthetic,multi_constraint,10475,Home and Kitchen,35.0
+S024,jumbo vacuum compression storage bags,synthetic,simple,10668,Home and Kitchen,
+S025,waterproof fabric shower curtain with a colorful artistic design to brighten up my bathroom,synthetic,use_case,11035,Home and Kitchen,
+S026,vintage floral metal tin wall sign for kitchen decoration under $25,synthetic,multi_constraint,10686,Home and Kitchen,25.0
+S027,comfy reading chair with footrest,synthetic,simple,10110,Home and Kitchen,
+S028,fabric shower curtain with a rustic wooden design for updating my guest bathroom,synthetic,use_case,10073,Home and Kitchen,
+S029,durable white glass dinnerware set with extra bowls for everyday family meals under $120,synthetic,multi_constraint,10373,Home and Kitchen,120.0
+S030,replacement laptop charger cable connector,synthetic,simple,7878,Electronics,
+S031,external follow focus motor for camera gimbal to control lens zoom smoothly,synthetic,use_case,6118,Electronics,
+S032,colorful instant camera film multipack with decorative borders under $35,synthetic,multi_constraint,7467,Electronics,35.0
+S033,locking laptop charging station cabinet,synthetic,simple,6673,Electronics,
+S034,wireless internet signal booster for home to improve dead zones,synthetic,use_case,7703,Electronics,
+S035,Affordable large screen computer for everyday web browsing and office work under $325,synthetic,multi_constraint,7329,Electronics,325.0
+S036,replacement laptop gpu cooling fan,synthetic,simple,7243,Electronics,
+S037,Fast lightweight notebook for college coursework and multitasking with plenty of storage,synthetic,use_case,7994,Electronics,
+S038,Protective leather folio stand cover for a 10.5 inch tablet under $25,synthetic,multi_constraint,6547,Electronics,25.0
+S039,10tb enterprise internal hard drive,synthetic,simple,7150,Electronics,
+S040,personalized photo backdrop cloth to use for portrait photography sessions with custom images,synthetic,use_case,7140,Electronics,
+S041,durable folding children headphones with volume limit for safe listening under $50,synthetic,multi_constraint,6120,Electronics,50.0
+S042,replacement headphone ear cushions,synthetic,simple,6819,Electronics,
+S043,shockproof storage pouch for carrying portable external hard drives while traveling,synthetic,use_case,6577,Electronics,
+S044,wireless noise cancelling gaming headset with dual batteries for multiplatform use under $415,synthetic,multi_constraint,7129,Electronics,415.0
+S045,charcoal leather front seat covers,synthetic,simple,1495,Automotive,
+S046,steering wheel food tray for eating while traveling on long road trips,synthetic,use_case,251,Automotive,
+S047,fuel line o ring rebuild kit for motorcycle under 10 dollars,synthetic,multi_constraint,1972,Automotive,10.0
+S048,protective car key fob case,synthetic,simple,1439,Automotive,
+S049,rear hydraulic brake hose replacement for my suv to fix stopping issues,synthetic,use_case,664,Automotive,
+S050,heavy duty front suspension stabilizer bar bushing and bracket kit for my truck under $90,synthetic,multi_constraint,1683,Automotive,90.0
+S051,corvette car keychain,synthetic,simple,1911,Automotive,
+S052,cute animal license plate frame to decorate my car with a funny design,synthetic,use_case,806,Automotive,
+S053,high grade rubber exhaust pipe rings for two stroke dirt bike maintenance under $20,synthetic,multi_constraint,345,Automotive,20.0
+S054,plastic trim restorer,synthetic,simple,1775,Automotive,
+S055,mesh window covers for sleeping in the back of my truck during camping trips,synthetic,use_case,1604,Automotive,
+S056,colorful interior vent trim pieces to decorate my SUV dash under $50,synthetic,multi_constraint,1535,Automotive,50.0
+S057,custom photo car air freshener,synthetic,simple,869,Automotive,
+S058,hitch hole plugs and trim ring set to protect my truck bed,synthetic,use_case,392,Automotive,
+S059,breathable mesh racing cap for track days under $40,synthetic,multi_constraint,105,Automotive,40.0
+S060,folding camping stove wind guard,synthetic,simple,16635,Sports and Outdoors,
+S061,insulated water bottle with digital temperature display for keeping drinks cold all day,synthetic,use_case,17561,Sports and Outdoors,
+S062,solid replacement tire for electric scooter to prevent flat tires under $40,synthetic,multi_constraint,16973,Sports and Outdoors,40.0
+S063,exercise band workout exercise chart,synthetic,simple,16834,Sports and Outdoors,
+S064,secure braided cable lock with keys to protect my electric bike from theft,synthetic,use_case,16168,Sports and Outdoors,
+S065,bulk plastic perforated practice balls for backyard batting drills with kids under $65,synthetic,multi_constraint,16063,Sports and Outdoors,65.0
+S066,soft longboard wheels,synthetic,simple,16257,Sports and Outdoors,
+S067,multipurpose workout chair for core strengthening and back stretching at home,synthetic,use_case,17031,Sports and Outdoors,
+S068,comfortable black protective guards for indoor volleyball games and practices under $40,synthetic,multi_constraint,16098,Sports and Outdoors,40.0
+S069,chamber laser bore sighter,synthetic,simple,17664,Sports and Outdoors,
+S070,comfortable short sleeve floral shirt for everyday casual wear during hot weather,synthetic,use_case,16111,Sports and Outdoors,
+S071,portable telescopic fishing rod and reel combo with a carrying case for travel under $50,synthetic,multi_constraint,16639,Sports and Outdoors,50.0
+S072,gym wrist wraps for weightlifting,synthetic,simple,17338,Sports and Outdoors,
+S073,illuminated rifle scope with mounts for target shooting in low light conditions,synthetic,use_case,17853,Sports and Outdoors,
+S074,durable and lightweight golf stand bag with a four way divider for walking the course under $350,synthetic,multi_constraint,16780,Sports and Outdoors,350.0
+S075,smartwatch charging cable and case,synthetic,simple,3288,Cell Phones and Accessories,
+S076,heavy duty phone case for large smartphone to prevent drops and scratches,synthetic,use_case,3223,Cell Phones and Accessories,
+S077,full body clear skin protector and screen film for new samsung phone under $25,synthetic,multi_constraint,3794,Cell Phones and Accessories,25.0
+S078,heavy duty rugged phone cover,synthetic,simple,3331,Cell Phones and Accessories,
+S079,leather wallet case with card holder and crossbody strap for daily use,synthetic,use_case,3302,Cell Phones and Accessories,
+S080,heavy duty portable solar charger with built-in camping lights for outdoor hiking under $50,synthetic,multi_constraint,2758,Cell Phones and Accessories,50.0
+S081,braided stretch nylon watch band,synthetic,simple,2655,Cell Phones and Accessories,
+S082,protective phone case with ring holder for my new phone,synthetic,use_case,2411,Cell Phones and Accessories,
+S083,replacement screen assembly with frame for fixing a cracked phone display under $50,synthetic,multi_constraint,2464,Cell Phones and Accessories,50.0
+S084,clear transparent smartphone cover,synthetic,simple,2333,Cell Phones and Accessories,
+S085,protective phone cover with a built-in kickstand for watching videos safely on my large smartphone,synthetic,use_case,3372,Cell Phones and Accessories,
+S086,multi-port wall charger for multiple devices with fast charging capabilities under $30,synthetic,multi_constraint,2962,Cell Phones and Accessories,30.0
+S087,dual sim android smartphone,synthetic,simple,3530,Cell Phones and Accessories,
+S088,clear magnetic phone case to protect my device while supporting wireless charging,synthetic,use_case,3849,Cell Phones and Accessories,
+S089,leather flip phone case with screen protectors for my foldable device under $20,synthetic,multi_constraint,2097,Cell Phones and Accessories,20.0
+S090,decorative solar pathway lights,synthetic,simple,18074,Tools and Home Improvement,
+S091,keyed cam locks for securing storage cabinet doors securely,synthetic,use_case,18402,Tools and Home Improvement,
+S092,high pressure filtered shower head with multiple spray modes for hard water under $15,synthetic,multi_constraint,18954,Tools and Home Improvement,15.0
+S093,electric water jug pump,synthetic,simple,19402,Tools and Home Improvement,
+S094,round over router bit for woodworking edges with smooth finish,synthetic,use_case,18514,Tools and Home Improvement,
+S095,cute little robot lamp with adjustable joints for a child's bedroom under $20,synthetic,multi_constraint,19602,Tools and Home Improvement,20.0
+S096,black handheld shower head,synthetic,simple,18797,Tools and Home Improvement,
+S097,drill bit socket wrench for installing shutters and wing nuts quickly,synthetic,use_case,18750,Tools and Home Improvement,
+S098,high capacity replacement power tool batteries and fast charger set under $105,synthetic,multi_constraint,18818,Tools and Home Improvement,105.0
+S099,brown floor vent registers,synthetic,simple,19937,Tools and Home Improvement,
+S100,replacement disposable filter bags for a medium sized shop vacuum to clean up sawdust,synthetic,use_case,19350,Tools and Home Improvement,
+S101,small wall repair roller and white paint paste for covering scuffs and marks under $10,synthetic,multi_constraint,19241,Tools and Home Improvement,10.0
+S102,galaxy star projector night light,synthetic,simple,18975,Tools and Home Improvement,
+S103,retro modern pendant light with a white metal shade for over the kitchen island,synthetic,use_case,18714,Tools and Home Improvement,
+S104,portable precision screwdriver set with magnetic bits for fixing eyeglasses and small electronics under $10,synthetic,multi_constraint,19989,Tools and Home Improvement,10.0
+S105,motion sickness travel patches,synthetic,simple,9209,Health and Household,
+S106,natural whitening dental gel to improve gum health and freshen breath,synthetic,use_case,8820,Health and Household,
+S107,waterproof transparent sensor adhesive patches for swimming under $20,synthetic,multi_constraint,8857,Health and Household,20.0
+S108,biodegradable compressed disposable travel towels,synthetic,simple,8628,Health and Household,
+S109,extra strength fruit flavored hemp gummy bears for daily wellness support,synthetic,use_case,8388,Health and Household,
+S110,rechargeable lower back heating wrap with auto timer for muscle pain relief under $50,synthetic,multi_constraint,8452,Health and Household,50.0
+S111,disposable wet mop refills,synthetic,simple,9653,Health and Household,
+S112,purple graduation party paper napkins for table decoration,synthetic,use_case,8743,Health and Household,
+S113,natural mint and pink salt nasal inhaler set for allergy relief under $35,synthetic,multi_constraint,9351,Health and Household,35.0
+S114,large graduation gift bags with tissue paper,synthetic,simple,9059,Health and Household,
+S115,reusable soft silicone ear plugs for sleeping to block out noise comfortably,synthetic,use_case,9569,Health and Household,
+S116,comfortable stylish replacement wrist strap for a walking cane with a secure fit under $15,synthetic,multi_constraint,9677,Health and Household,15.0
+S117,heavy duty kitchen grease cleaner,synthetic,simple,8114,Health and Household,
+S118,medical alert ID bracelet with a QR code for emergency health information,synthetic,use_case,8397,Health and Household,
+S119,disposable clear plastic dessert bowls with spoons in bulk for a party under $55,synthetic,multi_constraint,9655,Health and Household,55.0
+S120,clear magnetic fridge calendar board,synthetic,simple,13138,Office Products,
+S121,diy beadable pens for making custom teacher gifts and classroom rewards,synthetic,use_case,13286,Office Products,
+S122,clear acrylic magnetic refrigerator calendar set with markers under 20 dollars,synthetic,multi_constraint,12472,Office Products,20.0
+S123,resistance band exercise workout posters,synthetic,simple,12266,Office Products,
+S124,acid free liquid book binding glue for repairing old torn pages,synthetic,use_case,12280,Office Products,
+S125,"I need a soft floral fabric wrist strap to hold my keys easily, under $15.",synthetic,multi_constraint,13097,Office Products,15.0
+S126,minimalist wall calendar planner,synthetic,simple,12754,Office Products,
+S127,heavy duty paper shredder for destroying sensitive home documents securely,synthetic,use_case,12085,Office Products,
+S128,patriotic DIY ballpoint pen set for school writing projects and gifts under $15,synthetic,multi_constraint,13386,Office Products,15.0
+S129,double window mailing envelopes,synthetic,simple,12066,Office Products,
+S130,comfortable neck strap with a safety release buckle to hold my work keys daily,synthetic,use_case,12793,Office Products,
+S131,pack of carbonless cash and rent receipt books for small business tracking under $50,synthetic,multi_constraint,12762,Office Products,50.0
+S132,custom printed corrugated shipping boxes,synthetic,simple,13114,Office Products,
+S133,spanish language church bulletin paper for printing weekly Sunday worship programs easily,synthetic,use_case,13736,Office Products,
+S134,minimalist merino wool felt desk mat for a home office setup with a non-slip backing under $65,synthetic,multi_constraint,13819,Office Products,65.0
+S135,cute animal succulent flower pot,synthetic,simple,15887,Patio Lawn and Garden,
+S136,foldable anchor bags to keep swimming pool steps from floating,synthetic,use_case,14703,Patio Lawn and Garden,
+S137,chicken coop enrichment toys and swings set with a xylophone under $25,synthetic,multi_constraint,14116,Patio Lawn and Garden,25.0
+S138,funny science fiction themed doormat,synthetic,simple,15313,Patio Lawn and Garden,
+S139,humorous entry rug for guests with dogs and bourbon,synthetic,use_case,14972,Patio Lawn and Garden,
+S140,pack of breathable fabric pots for growing vegetables in my backyard garden under $30,synthetic,multi_constraint,15487,Patio Lawn and Garden,30.0
+S141,ceramic orchid pot with drainage,synthetic,simple,15443,Patio Lawn and Garden,
+S142,sunflower windsock flag to hang on my front porch for spring decor,synthetic,use_case,14884,Patio Lawn and Garden,
+S143,silver hanging disco ball planter set for indoor houseplants with drainage holes under $35,synthetic,multi_constraint,15987,Patio Lawn and Garden,35.0
+S144,snowblower auger drive belt replacement,synthetic,simple,15525,Patio Lawn and Garden,
+S145,I need a replacement drive belt for my winter snow blower to fix the transmission.,synthetic,use_case,15977,Patio Lawn and Garden,
+S146,Looking for a foldable portable charcoal grill for backyard cooking and camping under $75.,synthetic,multi_constraint,15331,Patio Lawn and Garden,75.0
+S147,Custom birth flower plant pot,synthetic,simple,14067,Patio Lawn and Garden,
+S148,Long stainless steel cooking tweezers for precision grilling and handling hot food safely.,synthetic,use_case,14281,Patio Lawn and Garden,
+S149,Water repellent outdoor lumbar pillows in aqua green for patio furniture under $40.,synthetic,multi_constraint,14201,Patio Lawn and Garden,40.0
+M000,waterproof hiking boots,manual,simple,,,
+M001,phone case,manual,simple,,,
+M002,non-stick frying pan,manual,simple,,,
+M003,car seat covers,manual,simple,,,
+M004,bluetooth speaker,manual,simple,,,
+M005,women's running shoes,manual,simple,,,
+M006,cordless drill,manual,simple,,,
+M007,dog bed,manual,simple,,,
+M008,comfortable sneakers I can wear all day at work standing on my feet,manual,use_case,,,
+M009,a stand to hold my phone on the car dashboard while using GPS,manual,use_case,,,
+M010,something to keep coffee hot during my long commute,manual,use_case,,,
+M011,a kitchen gadget to chop vegetables quickly for meal prep,manual,use_case,,,
+M012,charger cable for charging my phone in the car on road trips,manual,use_case,,,
+M013,a warm jacket for walking the dog on cold winter mornings,manual,use_case,,,
+M014,storage organiser to tidy up a small bathroom,manual,use_case,,,
+M015,headphones for blocking noise while studying in a library,manual,use_case,,,
+M016,a gift for a teenage boy who likes gaming and tech,manual,use_case,,,
+M017,tool to clean the inside of my car seats and floor mats,manual,use_case,,,
+M018,"lightweight waterproof jacket for hiking in rain, packable, under $80",manual,multi_constraint,,,80.0
+M019,"durable protective case for an iPhone with a strong grip, under $20",manual,multi_constraint,,,20.0
+M020,"cast iron skillet for searing steak, pre-seasoned, under $40",manual,multi_constraint,,,40.0
+M021,"men's leather wallet, slim, with RFID blocking, under $30",manual,multi_constraint,,,30.0
+M022,"wireless earbuds for running that stay in place, sweat resistant, under $50",manual,multi_constraint,,,50.0
+M023,"set of LED headlight bulbs for my car, bright white, easy install, under $40",manual,multi_constraint,,,40.0
+M024,"women's summer dress, breathable cotton, casual, for a beach holiday under $35",manual,multi_constraint,,,35.0
+M025,"electric kettle with temperature control for green tea, under $60",manual,multi_constraint,,,60.0
+M026,"portable power bank for travel, fast charging, fits in a pocket, under $30",manual,multi_constraint,,,30.0
+M027,"kids' backpack for school, lightweight with bottle pockets, under $25",manual,multi_constraint,,,25.0
+M028,"non-slip yoga mat, thick for knee support, easy to carry, under $30",manual,multi_constraint,,,30.0
+M029,"set of kitchen knives with a block, stays sharp, for a beginner cook under $70",manual,multi_constraint,,,70.0
