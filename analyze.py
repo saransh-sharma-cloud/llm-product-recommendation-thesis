@@ -3,7 +3,7 @@ from collections import Counter
 from scipy.stats import wilcoxon
 import matplotlib; matplotlib.use("Agg"); import matplotlib.pyplot as plt
 
-D = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "data"); OUT = os.path.join(D, "..", "results"); os.makedirs(f"{OUT}/figures", exist_ok=True)
+D = os.path.dirname(os.path.abspath(__file__)); OUT = os.path.join(D, "results"); os.makedirs(f"{OUT}/figures", exist_ok=True)
 q = pd.read_csv(f"{D}/queries.csv")
 runs = json.load(open(f"{D}/runs.json"))
 qrels = {k: {int(i): v for i, v in d.items()} for k, d in json.load(open(f"{D}/qrels.json")).items()}

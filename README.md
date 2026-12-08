@@ -8,24 +8,26 @@ Code, data and results for the MSc thesis *An LLM-Enhanced Personalised Product 
 
 **Dataset:** [milistu/AMAZON-Products-2023](https://huggingface.co/datasets/milistu/AMAZON-Products-2023), 20,000-product subset (10 categories × 2,000).
 
-## Repository layout
+## Files
 
-| Path | Contents |
+All files are in the top folder of this repository.
+
+| Files | Contents |
 |---|---|
-| `notebooks/LLM_RecSys_Experiment_v4.ipynb` | Full experiment: data preparation, indexing, query generation, intent extraction, retrieval and re-ranking |
-| `notebooks/LLM_RecSys_Export_v5.ipynb` | Runs the pipeline and exports the pooled judging tasks |
-| `notebooks/LLM_RecSys_Explanations_v6.ipynb` | Explanation generation and rating study (RQ4), live intent-latency probe |
-| `src/` | The same code as plain Python (py:percent) files |
-| `data/` | Queries, extracted intents, system runs, relevance labels (`qrels.json`), judged products |
-| `analysis/analyze.py` | Computes every metric, test, table and figure in Chapter 5 from `data/` |
-| `results/` | Output tables (CSV/JSON) and figures |
+| `LLM_RecSys_Experiment_v4.ipynb` | Full experiment: data preparation, indexing, query generation, intent extraction, retrieval and re-ranking |
+| `LLM_RecSys_Export_v5.ipynb` | Runs the pipeline and exports the pooled judging tasks |
+| `LLM_RecSys_Explanations_v6.ipynb` | Explanation generation and rating study (RQ4), live intent-latency probe |
+| `llm_recsys_*.py` | The same code as plain Python (py:percent) files |
+| `queries.csv`, `intents.jsonl`, `runs.json`, `qrels.json`, `judge_products.csv`, `dataset_stats.json` | Queries, extracted intents, system runs, relevance labels, judged products, dataset statistics |
+| `analyze.py` | Computes every metric, test, table and figure in Chapter 5 from the data files |
+| `*.csv`, `judge_*.json`, `fig_*.png` | Result tables and figures |
 
 ## Reproduce
 
 1. Open a notebook in Google Colab, add `GEMINI_API_KEY` to Colab Secrets (never paste a key into code), and choose Run all. Outputs are cached on Google Drive.
-2. To recompute the results from the saved data: `pip install -r requirements.txt` then `python analysis/analyze.py`.
+2. To recompute the results from the saved data: `pip install -r requirements.txt` then `python analyze.py`.
 
-`DRY_RUN=1 python src/llm_recsys_experiment.py` runs an offline smoke test with a stub LLM.
+`DRY_RUN=1 python llm_recsys_experiment.py` runs an offline smoke test with a stub LLM.
 
 ## Note on relevance labels
 
