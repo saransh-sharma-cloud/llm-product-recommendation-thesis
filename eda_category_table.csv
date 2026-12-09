@@ -1,0 +1,11 @@
+top_category,items,priced_pct,median_price,q1_price,q3_price,median_title_words,median_doc_tokens,over_128_tokens_pct,median_rating_count,mean_avg_rating,desc_empty_pct,unique_leaf_paths
+Automotive,2000,69.6,19.99,11.99,57.08,21.0,315.0,92.7,6.0,3.96,0.0,539
+Cell Phones and Accessories,2000,74.7,12.99,9.99,17.99,27.0,378.0,96.2,12.0,4.02,0.0,52
+Clothing Shoes and Jewelry,2000,74.4,27.95,16.99,49.99,12.0,224.0,81.3,11.0,4.08,0.0,567
+Electronics,2000,65.7,22.99,11.99,119.74,25.0,405.0,93.6,10.0,4.02,0.0,300
+Health and Household,2000,67.0,16.99,10.99,25.99,22.0,353.0,90.4,21.0,4.07,0.0,395
+Home and Kitchen,2000,64.4,21.25,13.54,37.99,24.0,383.0,94.8,8.0,4.08,0.0,530
+Office Products,2000,70.6,13.99,8.99,22.99,25.0,386.0,95.3,11.0,4.23,0.0,242
+Patio Lawn and Garden,2000,60.2,24.99,14.99,51.3,24.0,397.0,96.2,8.0,3.8,0.0,281
+Sports and Outdoors,2000,68.4,22.08,12.99,39.99,17.0,283.0,85.3,11.0,4.17,0.0,624
+Tools and Home Improvement,2000,71.0,19.98,11.99,39.99,23.0,360.0,93.3,10.0,4.03,0.0,492

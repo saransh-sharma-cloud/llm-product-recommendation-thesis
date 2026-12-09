@@ -1,0 +1,262 @@
+{
+ "raw_missing": {
+  "title_missing_pct": 0.0,
+  "description_empty_pct": 0.0,
+  "features_empty_pct": 4.96,
+  "price_missing_pct": 30.69,
+  "rating_count_zero_pct": 0.01,
+  "category_path_empty_pct": 2.21
+ },
+ "subset_missing": {
+  "title_missing_pct": 0.0,
+  "description_empty_pct": 0.0,
+  "features_empty_pct": 4.36,
+  "price_missing_pct": 31.39,
+  "rating_count_zero_pct": 0.0,
+  "category_path_empty_pct": 1.14
+ },
+ "raw_columns": [
+  "parent_asin",
+  "date_first_available",
+  "title",
+  "description",
+  "filename",
+  "main_category",
+  "categories",
+  "store",
+  "average_rating",
+  "rating_number",
+  "price",
+  "features",
+  "details",
+  "top_category"
+ ],
+ "raw_price": {
+  "count": 81264.0,
+  "mean": 54.983118108879694,
+  "std": 287.12236587928544,
+  "min": 0.01,
+  "5%": 6.99,
+  "25%": 12.99,
+  "50%": 20.46,
+  "75%": 39.99,
+  "95%": 179.95,
+  "99%": 624.1664999999979,
+  "max": 49484.08
+ },
+ "subset_price": {
+  "count": 13722.0,
+  "mean": 57.94138755283486,
+  "std": 244.5868418601722,
+  "min": 0.01,
+  "5%": 6.99,
+  "25%": 11.99,
+  "50%": 19.59,
+  "75%": 38.95,
+  "95%": 199.99,
+  "99%": 797.9495999999998,
+  "max": 21111.35
+ },
+ "subset_title_words": {
+  "count": 20000.0,
+  "mean": 21.29755,
+  "std": 8.086920545652596,
+  "min": 1.0,
+  "25%": 16.0,
+  "50%": 22.0,
+  "75%": 28.0,
+  "95%": 32.0,
+  "max": 79.0
+ },
+ "subset_desc_words": {
+  "count": 20000.0,
+  "mean": 110.9212,
+  "std": 94.01261356400778,
+  "min": 1.0,
+  "25%": 32.0,
+  "50%": 91.0,
+  "75%": 169.0,
+  "95%": 281.0,
+  "max": 2664.0
+ },
+ "subset_n_features": {
+  "count": 20000.0,
+  "mean": 5.1829,
+  "std": 1.9779391300446683,
+  "min": 0.0,
+  "25%": 5.0,
+  "50%": 5.0,
+  "75%": 5.0,
+  "95%": 9.0,
+  "max": 22.0
+ },
+ "subset_path_depth": {
+  "count": 20000.0,
+  "mean": 4.35955,
+  "std": 1.0445230245990182,
+  "min": 0.0,
+  "25%": 4.0,
+  "50%": 4.0,
+  "75%": 5.0,
+  "95%": 6.0,
+  "max": 9.0
+ },
+ "subset_doc_words": {
+  "count": 20000.0,
+  "mean": 245.0392,
+  "std": 107.45381509969245,
+  "min": 21.0,
+  "25%": 160.0,
+  "50%": 246.0,
+  "75%": 324.0,
+  "95%": 420.0,
+  "max": 678.0
+ },
+ "subset_doc_tokens": {
+  "count": 20000.0,
+  "mean": 346.91405,
+  "std": 150.17788163509357,
+  "min": 33.0,
+  "25%": 233.0,
+  "50%": 352.0,
+  "75%": 450.0,
+  "95%": 587.0,
+  "max": 1467.0
+ },
+ "subset_rating_number": {
+  "count": 20000.0,
+  "mean": 97.7477,
+  "std": 1496.4671362710394,
+  "min": 1.0,
+  "25%": 3.0,
+  "50%": 10.0,
+  "75%": 29.0,
+  "95%": 178.04999999999927,
+  "max": 143663.0
+ },
+ "subset_avg_rating": {
+  "count": 20000.0,
+  "mean": 4.045839999999999,
+  "std": 1.0025287764435666,
+  "min": 1.0,
+  "25%": 3.7,
+  "50%": 4.4,
+  "75%": 4.7,
+  "95%": 5.0,
+  "max": 5.0
+ },
+ "doc_over_128_tokens_pct": 91.9,
+ "subset_unique_stores": 12235,
+ "subset_unique_leaf_paths": 4016,
+ "title_vocab_size_min_df5": 5952,
+ "top_title_terms": {
+  "Automotive": [
+   "car",
+   "compatible",
+   "replacement",
+   "cover",
+   "black",
+   "key",
+   "passenger",
+   "driver"
+  ],
+  "Cell Phones and Accessories": [
+   "case",
+   "phone",
+   "galaxy",
+   "iphone",
+   "samsung",
+   "pro",
+   "compatible",
+   "cover"
+  ],
+  "Clothing Shoes and Jewelry": [
+   "women",
+   "men",
+   "shirt",
+   "womens",
+   "sleeve",
+   "dress",
+   "casual",
+   "short"
+  ],
+  "Electronics": [
+   "usb",
+   "laptop",
+   "bluetooth",
+   "camera",
+   "wireless",
+   "pro",
+   "cable",
+   "ssd"
+  ],
+  "Health and Household": [
+   "pack",
+   "cleaner",
+   "relief",
+   "supplement",
+   "count",
+   "cleaning",
+   "capsules",
+   "support"
+  ],
+  "Home and Kitchen": [
+   "decor",
+   "room",
+   "wall",
+   "kitchen",
+   "storage",
+   "set",
+   "home",
+   "living"
+  ],
+  "Office Products": [
+   "office",
+   "ink",
+   "desk",
+   "pen",
+   "card",
+   "school",
+   "pens",
+   "pack"
+  ],
+  "Patio Lawn and Garden": [
+   "outdoor",
+   "garden",
+   "patio",
+   "hose",
+   "indoor",
+   "plant",
+   "pool",
+   "mat"
+  ],
+  "Sports and Outdoors": [
+   "men",
+   "unisex",
+   "women",
+   "hat",
+   "nfl",
+   "golf",
+   "adult",
+   "fishing"
+  ],
+  "Tools and Home Improvement": [
+   "light",
+   "led",
+   "lights",
+   "lamp",
+   "wall",
+   "tool",
+   "pack",
+   "solar"
+  ]
+ },
+ "price_bins": {
+  "<10": 2838,
+  "10-25": 5703,
+  "25-50": 2651,
+  "50-100": 1183,
+  "100-250": 810,
+  "250+": 537
+ }
+}

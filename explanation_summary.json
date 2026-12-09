@@ -1,0 +1,12 @@
+{
+  "n_explanations": 90,
+  "n_queries": 30,
+  "mean_relevance": 3.8777777777777778,
+  "mean_clarity": 4.988888888888889,
+  "mean_usefulness": 4.222222222222222,
+  "sd_relevance": 1.339359043233604,
+  "sd_clarity": 0.1054092553389461,
+  "sd_usefulness": 0.9213787638462887,
+  "faithful_pct": 95.55555555555556,
+  "mean_generation_latency_s": 3.128477517763774
+}

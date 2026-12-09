@@ -21,6 +21,10 @@ All files are in the top folder of this repository.
 | `queries.csv`, `intents.jsonl`, `runs.json`, `qrels.json`, `judge_products.csv`, `dataset_stats.json` | Queries, extracted intents, system runs, relevance labels, judged products, dataset statistics |
 | `analyze.py` | Computes every metric, test, table and figure in Chapter 5 from the data files |
 | `*.csv`, `judge_*.json`, `fig_*.png` | Result tables and figures |
+| `LLM_RecSys_Explanations_v7.ipynb`, `llm_recsys_explanations_v7.py` | Final explanation run (RQ4), also exports the re-ranking candidates |
+| `explanations.csv`, `explanation_summary.json`, `intent_latency_live.json`, `run_info_explanations.json` | RQ4 explanations and ratings, live LLM latency, models used |
+| `LLM_RecSys_EDA.ipynb`, `llm_recsys_eda.py`, `eda_stats.json`, `eda_category_table.csv`, `fig_eda_*.png` | Exploratory data analysis of the catalogue (thesis Section 4.4) |
+| `candidates.json`, `sensitivity.py`, `sensitivity.csv`, `fig_sensitivity.png` | Top-100 candidates per query and the re-ranking weight sensitivity analysis (thesis Section 4.13) |
 
 ## Reproduce
 
